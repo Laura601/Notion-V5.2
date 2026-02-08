@@ -1,0 +1,21 @@
+{
+  "name": "Home Item Manager",
+  "short_name": "HomeInv",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "https://unpkg.com/lucide-static@0.344.0/icons/package-open.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://unpkg.com/lucide-static@0.344.0/icons/package-open.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512"
+    }
+  ]
+}

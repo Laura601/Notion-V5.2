@@ -1,0 +1,5 @@
+{
+  "name": "Home Item Manager PWA 2.0",
+  "description": "A robust, mobile-first PWA for managing household inventory. Features a hierarchical storage system with a MongoDB-compatible schema structure, simulated locally for immediate preview.",
+  "requestFramePermissions": []
+}
